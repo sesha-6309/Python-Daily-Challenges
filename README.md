@@ -1,6 +1,6 @@
-# 🐍 Python 60 Day Challenge
+# 🐍 Python 10 Day Challenge
 
-Welcome to my Python 60 Day Challenge repository!  
+Welcome to my Python 10 Day Challenge repository!  
 This repository is a structured daily log of Python programming challenges focused on building logic, improving problem-solving skills, and implementing real-world inspired mini systems.
 
 ---
@@ -32,7 +32,8 @@ Each day's challenge includes:
 
 ## 🎯 Objectives
 
-- Solve one Python challenge daily for 60 days  
+- Solve one Python challenge daily for 1
+- 0 days  
 - Strengthen logical thinking and analytical skills  
 - Practice real-world inspired problem simulations  
 - Improve structured coding and clean implementation  
